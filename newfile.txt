@@ -1,2 +1,1 @@
-new file
-LINE 2
+new contents
